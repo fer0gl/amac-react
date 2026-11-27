@@ -1,0 +1,278 @@
+/* Solo aplica cuando <body> tiene la clase .pagina-solicitudes (ver useClaseBody) */
+.pagina-solicitudes {
+
+    /* pagina de mis solicitudes */
+    & {
+        padding-bottom: 5.5rem;
+    }
+
+    .encabezado-solicitudes {
+        margin-bottom: 1.5rem;
+    }
+
+    .encabezado-solicitudes h1 {
+        font-size: 1.75rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .encabezado-solicitudes p {
+        display: none;
+    }
+
+    /* lista de solicitudes */
+    .lista-solicitudes {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    /* tarjeta de solicitud */
+    .tarjeta-solicitud {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 1rem;
+        border: 1px solid #cccccc;
+        border-radius: 0.5rem;
+        background-color: white;
+    }
+
+    /* info de la solicitud */
+    .informacion-solicitud {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+
+    .fecha-solicitud {
+        margin: 0;
+        color: #858da3;
+        font-size: 0.875rem;
+    }
+
+    .informacion-solicitud h2 {
+        margin: 0;
+        font-size: 1.25rem;
+    }
+
+    .empresa-solicitud {
+        margin: 0;
+        color: var(--color-acento);
+        font-size: 1rem;
+    }
+
+    .detalles-solicitud {
+        margin: 0;
+        font-size: 0.875rem;
+    }
+
+    /* estado de postulacion */
+    .acciones-solicitud {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .estado-solicitud {
+        display: inline-block;
+        padding: 0.4rem 0.75rem;
+        border-radius: 2rem;
+        font-size: 0.875rem;
+        font-weight: 600;
+    }
+
+    .pendiente {
+        background-color: #fff1b8;
+        color: #875000;
+    }
+
+    .aceptado {
+        background-color: #d2f7e3;
+        color: #116b3c;
+    }
+
+    .rechazado {
+        background-color: #fbdada;
+        color: #a32121;
+    }
+
+    /* botones de solicitudes */
+    .boton-solicitud {
+        min-height: 44px;
+        padding: 0.5rem 0.75rem;
+        border: 1px solid var(--color-primario);
+        border-radius: 0.25rem;
+        background-color: white;
+        color: var(--color-primario);
+        font-family: var(--fuente-texto);
+        font-size: 0.875rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .boton-oscuro {
+        background-color: var(--color-primario);
+        color: white;
+    }
+
+    /* footer oculto en telefono */
+    & .pie-pagina {
+        display: none;
+    }
+
+    /* header telefono */
+    .encabezado-solicitudes-movil {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        background-color: var(--color-primario);
+        color: white;
+        position: relative;
+        justify-content: center;
+        min-height: 60px;
+    }
+
+    .encabezado-solicitudes-movil h1 {
+        display: block;
+        margin: 0;
+        font-size: 1.125rem;
+        flex: 1;
+        text-align: center;
+        color: white;
+        font-family: var(--fuente-texto);
+        font-weight: 600;
+    }
+
+    /* flecha para regresar */
+    .flecha-regresar {
+        color: white;
+        font-size: 1.5rem;
+        text-decoration: none;
+        position: absolute;
+        left: 1rem;
+    }
+
+    .flecha-regresar img {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+    }
+
+    /* ocultar header normal en telefono */
+    & .encabezado {
+        display: none;
+    }
+
+    & .encabezado-solicitudes {
+        display: none;
+    }
+
+    /* nav inferior */
+    .navegacion-inferior {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 0.75rem 0.5rem;
+        background-color: white;
+        border-top: 1px solid #dddddd;
+        z-index: 10;
+    }
+
+    .navegacion-inferior a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.25rem;
+        flex: 1;
+        color: var(--color-primario);
+        text-decoration: none;
+        font-size: 0.75rem;
+    }
+
+    .navegacion-inferior .activo {
+        font-weight: 600;
+    }
+
+    /* iconos de navegacion inferior */
+    .navegacion-inferior img {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+    }
+
+    /* diseño para computadora */
+    @media (min-width: 768px) {
+        /* ocultar elementos de telefono */
+        .encabezado-solicitudes-movil,
+        .navegacion-inferior {
+            display: none;
+        }
+        & .encabezado {
+            display: block;
+        }
+        & .encabezado-solicitudes {
+            display: flex;
+        }
+        & {
+            padding-bottom: 0;
+        }
+        /* contenido principal */
+        & #principal {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        /* encabezado */
+        .encabezado-solicitudes {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        .encabezado-solicitudes h1 {
+            font-size: 2rem;
+            margin: 0;
+        }
+        .encabezado-solicitudes p {
+            display: block;
+            font-size: 0.875rem;
+        }
+        /* tarjetas */
+        .tarjeta-solicitud {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            border: none;
+            box-shadow: 0 2px 8px #00000015;
+        }
+        .informacion-solicitud h2 {
+            font-size: 1.5rem;
+        }
+        /* estados y botones a la derecha */
+        .acciones-solicitud {
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0.75rem;
+        }
+        .boton-solicitud {
+            white-space: nowrap;
+        }
+        /* footer */
+        & .pie-pagina {
+            display: block;
+            margin-top: 3rem;
+            padding: 1.5rem;
+            text-align: center;
+            border-top: 1px solid #dddddd;
+            font-size: 0.875rem;
+        }
+    }
+
+}
