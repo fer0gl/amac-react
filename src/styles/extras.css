@@ -1,0 +1,229 @@
+/* Estilos nuevos de la versión en React.
+   Todo lo demás viene tal cual de la Entrega 2. */
+
+/* el logo ahora siempre es enlace: sin subrayado */
+.logo {
+    text-decoration: none;
+}
+
+/* "Ayuda gratuita": el espacio normal se perdía dentro del botón flex */
+@media (min-width: 768px) {
+    .boton-ayuda::after {
+        content: "\00a0gratuita";
+    }
+}
+
+/* pie de página general (cada página puede ajustarlo en su propia hoja) */
+.pie-pagina {
+    padding: 1.5rem 1rem;
+    border-top: 1px solid #dddddd;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.pie-pagina p {
+    margin: 0 0 0.75rem;
+}
+
+.pie-pagina .enlaces-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+}
+
+/* texto solo para lectores de pantalla */
+.solo-lectores {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* enlace para saltar al contenido con teclado */
+.saltar-contenido {
+    position: absolute;
+    left: 1rem;
+    top: -4rem;
+    z-index: 100;
+    padding: 0.75rem 1rem;
+    background-color: var(--color-acento);
+    color: white;
+    font-weight: 600;
+    border-radius: 0.25rem;
+}
+
+.saltar-contenido:focus {
+    top: 1rem;
+}
+
+/* mensajes de error / éxito / estado */
+.mensaje {
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    border-left: 4px solid var(--color-primario);
+    background-color: var(--color-secundario);
+    font-size: 1.125rem;
+}
+
+.mensaje--error {
+    border-left-color: #a32121;
+    background-color: #fbdada;
+    color: #7a1515;
+}
+
+.mensaje--exito {
+    border-left-color: #116b3c;
+    background-color: #d2f7e3;
+    color: #0c4f2c;
+}
+
+/* botones de cerrar sesión (antes eran enlaces <a>) */
+button.salir,
+.nav-inferior button,
+.enlace-salir {
+    border: none;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.enlace-salir {
+    padding: 0;
+    color: white;
+    font-size: 1rem;
+}
+
+.nav-inferior button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    flex: 1;
+    min-width: 0;
+    min-height: 48px;
+    color: var(--color-primario);
+    font-size: 0.875rem;
+}
+
+.nav-inferior button img {
+    width: 24px;
+    height: 24px;
+}
+
+/* enlace de la página actual */
+.enlaces-nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 0.35rem;
+}
+
+.nav-inferior a.active {
+    font-weight: 700;
+}
+
+/* botones desactivados mientras se envía algo */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* filtros: ahora son <fieldset> con radios */
+fieldset.opciones-filtro {
+    margin: 0;
+    border: none;
+}
+
+/* horario y categoría en la tarjeta de vacante */
+.horario {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+
+.horario img {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+}
+
+/* estados que no existían en la Entrega 2 */
+.estado-solicitud.revision,
+.estado-candidato.revision {
+    background-color: #dceeff;
+    color: #2865a0;
+}
+
+.estado-solicitud.cancelada {
+    background-color: #eeeeee;
+    color: #555555;
+}
+
+.estado-candidato.rechazado {
+    background-color: #fbdada;
+    color: #a32121;
+}
+
+.estado-vacante.cerrada {
+    color: #555555;
+    border-color: #888888;
+}
+
+/* detalle de vacante: los datos del empleo ahora son h2 (orden correcto de encabezados) */
+.pagina-vacante .dato-empleo h2 {
+    font-size: 1rem;
+    margin: 0 0 0.25rem;
+}
+
+.pagina-vacante .acciones-detalle button.boton-postular {
+    min-height: 44px;
+    border-radius: 0.25rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* formulario de publicar vacante (reutiliza los estilos de registro de empresa) */
+.campo-empresa textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #bbbbbb;
+    border-radius: 0.25rem;
+    color: var(--color-primario);
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+    resize: vertical;
+}
+
+.ayuda-campo {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.grupo-opciones {
+    border: none;
+    padding: 0;
+    margin: 0 0 1rem;
+}
+
+.grupo-opciones legend {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.grupo-opciones label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    font-weight: 400;
+}
+
+/* solicitudes recibidas */
+.fecha-postulacion {
+    font-size: 0.95rem;
+}
