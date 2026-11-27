@@ -2,7 +2,9 @@
 
 Proyecto final de la bolsa de trabajo de AMAC. La hicimos en React con Vite, usando Supabase para la base de datos y el inicio de sesión, y está publicada en Vercel.
 
-Página: PEGAR_AQUI_LA_URL
+Página:(https://amac-react-git-main-fer0gls-projects.vercel.app/)
+        (https://amac-react-m1j3nha77-fer0gls-projects.vercel.app/)
+
 
 ## Integrantes
 
